@@ -1908,6 +1908,17 @@
       "source": "https://www.kk.dk/sites/default/files/2026-06/Data%20vedr.%20sammenligning%20af%20K%C3%B8benhavn%20med%20andre%20storbyer.pdf",
       "visibility": "public",
       "note": "City memo of 2026-06-19, data from Wonderful Copenhagen (Tourmis); short-term rentals not included"
+    },
+    {
+      "metric": "new_homes_completed",
+      "label": "Homes finished",
+      "value": 2500,
+      "status": "actual",
+      "unit": "homes",
+      "node_id": "cph-cap-urban-housing",
+      "as_of": "2025-12-31",
+      "source": "https://kk.dk/sites/default/files/2026-12/Boligredeg%C3%B8relsen_2026_Web-a.pdf",
+      "visibility": "public"
     }
   ],
   "challenges": [
@@ -2243,6 +2254,45 @@
       ]
     },
     {
+      "tech_id": "tech:digital-government-services-17955b34-b214-4381-8af5-76cdd3b8b72f",
+      "relevance": "high",
+      "discovery_hop": "direct",
+      "org_context": "Operational digital public-service delivery stack powering Københavns Kommune's citizen portals (Digital Citizen Services (MitID, AltID, Borger.dk and AI Tools), KK.dk, Borger.dk, MitID and AltID Citizen Portal).",
+      "status": "active",
+      "posture": "internalize",
+      "overlaps": [
+        {
+          "node_id": "cph-off-digital-services",
+          "kind": "implemented_by",
+          "note": "Core municipal e-government portal and digital citizen service delivery stack."
+        },
+        {
+          "node_id": "cph-chan-kk-borger",
+          "kind": "implemented_by",
+          "note": "Core municipal e-government portal and digital citizen service delivery stack."
+        }
+      ],
+      "last_scanned_at": null,
+      "canonical_title": "Digital Government Services",
+      "canonical_summary": "End-to-end online public services built on interoperable digital identity, open data exchanges, and automated citizen portals.",
+      "collection_label": null,
+      "metric1": 9,
+      "adjacent_neighbors": [
+        {
+          "tech_id": "tech:5g-6g-network-infrastructure-20311af5-6254-4e4a-bacd-f6410f94c9bb",
+          "title": "5G/6G Network Infrastructure",
+          "summary": "Radio and core networks for 5G today and 6G next, with higher data rates, lower delay and many more connected devices, but very uneven coverage",
+          "score": 0.649502
+        },
+        {
+          "tech_id": "tech:super-apps-9f288680-9da1-4094-b5c2-3648e5fa3b89",
+          "title": "Super Apps",
+          "summary": "One app for messaging, payments and many services, which keeps users inside one ecosystem and raises competition, privacy and resilience questions",
+          "score": 0.67237
+        }
+      ]
+    },
+    {
       "tech_id": "tech:digital-twin-water-networks-af5c91ff-da6f-438e-be50-615884ef8f52",
       "relevance": "high",
       "discovery_hop": "direct",
@@ -2260,7 +2310,7 @@
       "canonical_title": "Digital Twin Water Networks",
       "canonical_summary": "Virtual water networks simulating real-time flow, pressure, and failures",
       "collection_label": null,
-      "metric1": 7,
+      "metric1": 8,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:network-digital-twin-d86087a2-6d06-42c8-9bc4-35fa1cc29e46",
@@ -2552,6 +2602,11 @@
         {
           "node_id": "cph-chan-kk-borger",
           "kind": "augments"
+        },
+        {
+          "node_id": "cph-off-digital-services",
+          "kind": "implemented_by",
+          "note": "Verified digital identity and wallet authentication used for municipal services."
         }
       ],
       "last_scanned_at": null,
@@ -2645,6 +2700,32 @@
       "last_scanned_at": null,
       "canonical_title": "Storm Surge Barriers",
       "canonical_summary": "Closes waterways with movable gates during storms to protect low lying towns while leaving them open the rest of the time",
+      "collection_label": null,
+      "metric1": 9,
+      "adjacent_neighbors": []
+    },
+    {
+      "tech_id": "tech:underground-flood-control-tunnels-7af22ae7-95f9-4afc-9c69-6ead404fd540",
+      "relevance": "high",
+      "discovery_hop": "direct",
+      "org_context": "Stormwater retention and flood-defense engineering protecting Københavns Kommune (Cloudburst Management Plan (Skybrudsplan) and Drinking Water, Coastal Storm-Surge and Cloudburst Hydrological Resilience).",
+      "status": "active",
+      "posture": "internalize",
+      "overlaps": [
+        {
+          "node_id": "cph-off-cloudburst-water",
+          "kind": "implemented_by",
+          "note": "Subsurface stormwater retention, drainage tunnels, and urban flood-defense infrastructure."
+        },
+        {
+          "node_id": "cph-cap-coastal-flood",
+          "kind": "implemented_by",
+          "note": "Subsurface stormwater retention, drainage tunnels, and urban flood-defense infrastructure."
+        }
+      ],
+      "last_scanned_at": null,
+      "canonical_title": "Underground Flood Control Tunnels",
+      "canonical_summary": "Deep tunnels take storm water off a city's rivers and sewers when they are full. Capacity is fixed, and construction takes decades",
       "collection_label": null,
       "metric1": 9,
       "adjacent_neighbors": []
@@ -3952,7 +4033,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-30T23:08:07.712Z",
+  "built_at": "2026-12-31T09:54:25.046Z",
   "implications": [
     {
       "id": "imp-20260329-copenhagen-100pct-electric-buses",
@@ -4206,7 +4287,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Expands municipal balance-sheet backing to keep non-profit housing construction moving despite elevated building costs.",
-      "belief_delta": "Previously feared high construction costs would stall Copenhagen's non-profit housing pipeline; a DKK 1.5B municipal loan guarantee backs over 6,000 new almene boliger.",
+      "belief_delta": "A DKK 1.5B municipal loan guarantee backs over 6,000 new almene boliger.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -4240,7 +4321,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Accelerates privacy-preserving mobile credentials across Copenhagen's healthcare, library, and citizen-service touchpoints.",
-      "belief_delta": "Previously viewed eIDAS 2.0 wallets as a future cross-border compliance task; adding the digital health card to AltID accelerates near-term mobile credential integration across city services.",
+      "belief_delta": "Adding the digital health card to AltID accelerates near-term mobile credential integration across city services.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -4258,7 +4339,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Embeds embodied-carbon limits directly into urban zoning, shifting developers from demolition toward adaptive reuse.",
-      "belief_delta": "Previously treated embodied carbon as a voluntary developer metric; embedding building preservation and 5-minute-city rules into zoning shifts Copenhagen from demolition toward adaptive reuse.",
+      "belief_delta": "Embedding building preservation and 5-minute-city rules into zoning shifts Copenhagen from demolition toward adaptive reuse.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -4276,7 +4357,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Converts former port land into mixed-use urban housing while requiring synchronized school and M4 metro delivery.",
-      "belief_delta": "Previously tracked Nordhavn primarily as a masterplan vision; adopting the first Levantkaj local plan for 3,100 homes shifts execution pressure onto synchronized schools and M4 metro delivery.",
+      "belief_delta": "Adopting the first Levantkaj local plan for 3,100 homes shifts execution pressure onto synchronized schools and M4 metro delivery.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -4336,7 +4417,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Vendor transition on Denmark's core eID gateway requires careful municipal continuity testing and NIS2 security alignment.",
-      "belief_delta": "Previously took Denmark's national eID gateway operations as static background infrastructure; awarding NemLog-in to Aeven requires municipal continuity testing and NIS2 security alignment.",
+      "belief_delta": "Awarding NemLog-in to Aeven requires municipal continuity testing and NIS2 security alignment.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -4354,7 +4435,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Establishes binding disclosure and guardrail obligations for Copenhagen Solutions Lab and Koncern IT as municipal AI assistants expand.",
-      "belief_delta": "Previously treated EU AI Act rules as high-level European principles; DIGST Danish guidance translates them into binding disclosure and guardrail duties for Koncern IT and Copenhagen Solutions Lab.",
+      "belief_delta": "Danish guidance from DIGST tells Koncern IT and Copenhagen Solutions Lab how to meet the EU AI Act's transparency duties.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -4372,7 +4453,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Stable heating bills build public support for green heat investments even as water tariffs and construction costs rise.",
-      "belief_delta": "Previously worried district-heating electrification would push up utility bills; holding 2027 heating prices flat cushions households even as water tariffs rise.",
+      "belief_delta": "Holding 2027 heating prices flat cushions households even as water tariffs rise.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -4389,7 +4470,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Unlocks phased waterfront land-value capture that funds both new mixed-income neighborhoods and Copenhagen's metro debt.",
-      "belief_delta": "Previously saw port relocation as a multi-year bottleneck delaying waterfront land sales; moving the container terminal after 56 years immediately unlocks Nordhavn land-value capture.",
+      "belief_delta": "Moving the container terminal after 56 years immediately unlocks Nordhavn land-value capture.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -4407,7 +4488,7 @@
       ],
       "direction": "threat",
       "impact_summary": "HOFOR must answer to households in Copenhagen for a higher 2027 water price tied to investments in drinking water, climate adaptation and sewers.",
-      "belief_delta": "Previously treated climate-adaptation capex as largely invisible on household bills; HOFOR's 2027 water tariff hikes make the affordability trade-off of climate adaptation directly felt by residents.",
+      "belief_delta": "HOFOR's 2027 water tariff hikes make the affordability trade-off of climate adaptation directly felt by residents.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -4425,7 +4506,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Metroselskabet can now build M5, to be financed partly by a City of Copenhagen grant, with transfers at København H, DR Byen and Lergravsparken and a first stage expected in 2036.",
-      "belief_delta": "Previously treated the M5 metro spine as a contested long-term concept; parliamentary passage of the M5 Construction Act puts the legal framework for building it in place.",
+      "belief_delta": "Parliamentary passage of the M5 Construction Act puts the legal framework for building it in place.",
       "time_horizon": "3-5y",
       "confidence": "high",
       "status": "accepted"
@@ -4467,7 +4548,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Aligns rapid transit capacity with Nordhavn's port-to-housing transformation so new residents adopt metro over private cars.",
-      "belief_delta": "Previously viewed Outer Nordhavn housing as running ahead of rapid-transit links; opening the M4 extension EIA aligns metro capacity directly with port-to-housing conversion.",
+      "belief_delta": "Opening the M4 extension EIA aligns metro capacity directly with port-to-housing conversion.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -4519,7 +4600,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:denmark-copenhagen",
-    "checked_at": "2026-12-30T23:08:07.659Z",
+    "checked_at": "2026-12-31T09:54:24.990Z",
     "gaps": [
       {
         "kind": "unreviewed_hypothesis_challenge",
@@ -4584,6 +4665,12 @@
       {
         "kind": "stale_high_relevance_tech",
         "severity": "high",
+        "entity_id": "tech:digital-government-services-17955b34-b214-4381-8af5-76cdd3b8b72f",
+        "message": "High-relevance technology 'tech:digital-government-services-17955b34-b214-4381-8af5-76cdd3b8b72f' has never been scanned for signals."
+      },
+      {
+        "kind": "stale_high_relevance_tech",
+        "severity": "high",
         "entity_id": "tech:digital-twin-water-networks-af5c91ff-da6f-438e-be50-615884ef8f52",
         "message": "High-relevance technology 'tech:digital-twin-water-networks-af5c91ff-da6f-438e-be50-615884ef8f52' has never been scanned for signals."
       },
@@ -4622,6 +4709,12 @@
         "severity": "high",
         "entity_id": "tech:storm-surge-barriers-e460334b-fb3a-4f2f-98ed-c0e0bf3e94a6",
         "message": "High-relevance technology 'tech:storm-surge-barriers-e460334b-fb3a-4f2f-98ed-c0e0bf3e94a6' has never been scanned for signals."
+      },
+      {
+        "kind": "stale_high_relevance_tech",
+        "severity": "high",
+        "entity_id": "tech:underground-flood-control-tunnels-7af22ae7-95f9-4afc-9c69-6ead404fd540",
+        "message": "High-relevance technology 'tech:underground-flood-control-tunnels-7af22ae7-95f9-4afc-9c69-6ead404fd540' has never been scanned for signals."
       },
       {
         "kind": "stale_high_relevance_tech",
@@ -4670,6 +4763,12 @@
         "severity": "medium",
         "entity_id": "city_hotel_bednights",
         "message": "Measure 'Overnight stays in hotels and similar establishments, Copenhagen city area' (city_hotel_bednights) is stale (> 14 days since 2025-12-31)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "new_homes_completed",
+        "message": "Measure 'Homes finished' (new_homes_completed) is stale (> 14 days since 2025-12-31)."
       }
     ]
   },
@@ -4788,6 +4887,8 @@
         "caption": "People heading in similar directions share a ride, even where scattered trips would mean awkward transfers on fixed routes."
       },
       "description": [
+        "It works in real use, and it is the standard choice in the United States.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "A demand-responsive service takes trip requests, typically through a mobile app, and gives each rider a pickup time and a virtual stop. Routing software weighs requests, vehicle locations and traffic, then adjusts each vehicle's path as demand changes. People heading in similar directions share a vehicle.",
         "This kind of transit serves suburban, rural and off-peak travel, where scattered starting points and destinations would force awkward transfers between fixed routes."
       ],
@@ -4842,6 +4943,8 @@
         "caption": "Cities piloting these systems report shorter dwell times and less illegal parking."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Cameras, sensors and vehicle location data show which stretches of curb are occupied. Computer vision detects and classifies vehicles, while machine learning predicts demand. The platform then sets the use or price of each space, takes reservations through mobile apps and alerts enforcement officers to violations.",
         "The aim is to reduce double parking, blocked bike lanes and other conflicts at the roadside. Painted zones and fixed signs keep the same rules, whereas a digital curb can favor loading, passenger pickup or vehicle charging at different times."
       ],
@@ -4908,6 +5011,8 @@
         "caption": "Authorities can anticipate a bottleneck and test a fix virtually, before they change anything in the real world."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Sensors, cameras, connected vehicles, mobile devices and transit systems feed the twin with readings on traffic and movement. Data fusion combines these streams into one continuously updated model of the network. Predictive algorithms and machine learning then forecast traffic patterns, find likely bottlenecks and model how an incident spreads from one road to others.",
         "Transport authorities use the model to try a new signal timing or road layout virtually and to plan responses to major events. Unlike traffic management that reacts after congestion forms, it lets operators act on a predicted problem."
       ],
@@ -4994,6 +5099,8 @@
         "caption": "Auditors can trace each tonne from issuance to retirement."
       },
       "description": [
+        "A prototype works in real conditions, and use is still limited to pilots: 3 approved dMRV pilot projects.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A verification layer gathers data from business software, field sensors, drone images and satellite feeds. Each measurement is logged with a cryptographic signature, and AI checks look for anomalies and double counting. Smart contracts or tamper-proof registries then record who held each credit or certificate.",
         "Auditors use the record to trace each tonne of carbon from issuance to retirement. The system serves carbon projects, corporate emissions claims and national greenhouse gas inventories, and replaces much of the manual work of compiling evidence."
       ],
@@ -5070,6 +5177,8 @@
         "caption": "The home stays anchored while it rises and falls with the water, one way for cities to adapt to flood risk and rising seas."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots: 46 floating homes.",
+        "No record yet: Fiction, Dependencies.",
         "A floating home rests on a base that holds its weight on water, such as a pontoon platform or a set of steel drums. Anchors or guide posts keep it in position while the water level changes. The house above is often built from ordinary materials such as timber and steel.",
         "Floating homes give cities a way to live with floods and rising seas, using waterfront space where a fixed house would be at risk. The limit comes from movement: utility lines and shore connections must cope with a house that shifts with the water."
       ],
@@ -5156,6 +5265,8 @@
         "caption": "AI reads LiDAR, radar, cameras and GPS to steer, though service today is limited to pilots and early deployments in places such as campuses and airports."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Barriers, Dependencies.",
         "Each autonomous bus or shuttle senses its surroundings with LiDAR, radar and cameras, and uses GPS to locate itself. AI software reads these signals and steers the vehicle along its route. It can run in a dedicated bus corridor or share the road with other traffic.",
         "The aim is to run service without a driver in each vehicle. That makes smaller shuttles, more frequent trips and longer operating hours easier to offer. Mixed traffic is the hard case, because the software must cope with road users who behave unpredictably."
       ],
@@ -5232,6 +5343,8 @@
         "caption": "Operators can predict a failure and try fixes in simulation, without putting production traffic at risk."
       },
       "description": [
+        "It works in real use, and early adopters use it.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "The digital twin takes in data from sensors and network equipment to track traffic and the health of components. Its models capture both how the parts are connected and how they behave over time. Machine learning studies past data to predict failures and suggest better routes for traffic.",
         "Operators use it to try a proposed change in simulation before touching the real network, so a mistake there does not cause an outage. It also supports maintenance ahead of failures and automated repair of faults."
       ],
@@ -5358,6 +5471,8 @@
         "caption": "New routes, buildings and emergency protocols can be tried in the model without disrupting the streets."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "The city's twin takes in data from connected sensors, traffic cameras, utilities, weather stations and digital maps. Software processes these layers continuously, so changes on the streets show up in the model. Planners use it to spot patterns, test ideas and predict what follows.",
         "City officials can try a new transport route, an emergency plan or a building project in the model before changing anything on the ground. It also gives separate departments a shared picture and supports study of long-term environmental effects."
       ],
@@ -5464,6 +5579,9 @@
         "caption": "Planners can explore how routines might shift before they commit significant resources."
       },
       "description": [
+        "A proof of concept works in the lab.",
+        "Too early: Cost, Rules, Adoption.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "A behavioral digital twin takes in streams such as location traces, social media activity and transit use. Machine learning finds routines, preferences and social patterns in this data. The resulting virtual population is then run in a simulation to estimate how people respond when their surroundings or circumstances change.",
         "Planners and service designers use it to try a change to transit, public space or a cultural event on the model before committing resources. Unlike a static demographic profile, the twin changes as the behavior it copies changes."
       ],
@@ -5508,6 +5626,8 @@
         "caption": "Outages can be much shorter, because the network detects, isolates and reroutes on its own, in milliseconds."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "Distributed sensors and smart meters feed grid measurements to the algorithms, which use machine learning to spot anomalies. When a fault appears, the software diagnoses it and isolates the affected section. It then calculates a new route for power that keeps the rest of the system stable.",
         "The aim is shorter outages, because the network reconfigures itself instead of waiting for people to find the fault and switch lines. The same monitoring can flag degrading equipment, so crews can repair it before it fails."
       ],
@@ -5584,6 +5704,8 @@
         "caption": "Semi-submersible and spar hulls built in shipyards open deep-water sites where fixed-bottom structures cannot reach."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction.",
         "Each turbine stands on a floating platform that the mooring lines hold in place. A spar platform stays upright as a long, weighted cylinder with a low center of gravity. A semi-submersible sits partly under water and relies on buoyancy and ballast, while a tension-leg platform is pulled down by taut moorings.",
         "Floating platforms let wind farms use deep water, where winds are often stronger and steadier. Each design also has to suit the ports that handle it and the vessels that install it."
       ],
@@ -5670,6 +5792,8 @@
         "caption": "Researchers, travelers and tourism operators can draw on authenticated content, with a route to sharing revenue with the community."
       },
       "description": [
+        "A full prototype has been shown to work, and commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "The archive takes in oral histories and traditional performances as audio and video recordings, alongside images processed by photogrammetry. Contributions from community members are organized into structured records, and spatial mapping links each practice to its place. Machine learning can transcribe and analyze speech, including endangered dialects. The community curates the collection and sets the terms of access.",
         "The aim is to keep living knowledge available to younger generations while its holders decide what to share. Unlike an ordinary collection, the archive can attach cultural protocols to material and keep community accounts beside institutional ones. Researchers and visitors can draw on authenticated content."
       ],
@@ -5704,6 +5828,8 @@
         "caption": "A persona built from stolen and invented data can be flagged before an account opens, even when standard verification misses it."
       },
       "description": [
+        "It works in real use, and it is the standard choice in North America.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "A detection system examines whether the name, birth date, address and ID number in an application fit together. It compares them across records and institutions, and follows how the identity's credit history develops. Machine learning models flag inconsistencies, sometimes drawing on signals from the applicant's device and behavior.",
         "The job is to stop a fake persona before an account opens, or to catch it while it builds credit. Standard identity checks can pass such a persona because parts of its data are genuine."
       ],
@@ -5820,6 +5946,8 @@
         "caption": "Paying contactless with a biometric check means less card handling and less exposure of payment data."
       },
       "description": [
+        "It is fully proven, and it is the standard choice: 56% of global e-commerce consumer spend.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "A digital wallet keeps cards, keys and credentials on a device such as a smartphone. When the owner pays, tokenization sends a stand-in code, so the sensitive card data stays away from the checkout. A biometric check, such as a fingerprint or face scan, confirms who is paying.",
         "Paying this way needs no physical card and exposes less payment data. The same wallet can also hold transit passes, loyalty cards and proof of identity, such as a driver's license."
       ],
@@ -6096,6 +6224,8 @@
         "caption": "People control their own identity data, while their past actions build a reputation in trust registries that work across platforms."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Decentralized identity gives each person or organization cryptographic keys, held in a digital wallet. A trusted institution or peer network signs a credential, which is a statement about the holder. A service checks the signature, and the holder can disclose one attribute without revealing the rest. Past actions can also be scored into a reputation that other platforms look up.",
         "The purpose is to prove identity, humanity or qualifications across services without depending on each provider's separate login. A key alone does not show that one unique person holds it, so someone with many identities can game a reputation."
       ],
@@ -6202,6 +6332,8 @@
         "caption": "This lowers waterlogging risk, and the captured water can recharge groundwater and irrigate crops."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Crossbars and similar shaping of the road steer rain off the surface toward ditches, retention ponds or old gravel pits beside it. There the water is held for later use or soaks into the soil and refills groundwater.",
         "Green roads are meant to reduce flooding and waterlogging while saving water for dry periods. Unlike a road that only drains water away, they can supply irrigation for nearby fields."
       ],
@@ -6268,6 +6400,8 @@
         "caption": "Sensors time the spray to heat events, and evaporative cooling can lower local temperatures by several degrees."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Sensors in the irrigation network track temperature and soil moisture, and a controller combines these readings with weather data. It releases water through sprinklers, misters or drip lines, for example during a heat event. As water evaporates from pavement, soil or plants, it carries heat away.",
         "Cities use water this way to ease the urban heat island, their extra warmth compared with surrounding land, and to keep vegetation alive. The limit is water itself: the cooling depends on a steady supply of suitable quality."
       ],
@@ -6344,6 +6478,9 @@
         "caption": "Its scale, massing and fit with the surroundings can be judged on the spot, before it is built."
       },
       "description": [
+        "It works in realistic test conditions, and commercial use is at an early stage.",
+        "Too early: Cost, Rules.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "A phone, tablet or headset films the site and draws a three-dimensional model of the proposal over the live view. Computer vision and satellite positioning anchor the model to real coordinates. As the viewer walks around, the virtual structure stays in place among the real streets and buildings.",
         "Planners and residents use it to judge the scale, massing and fit of a project before construction. Unlike blueprints or renderings, it needs no skill in reading drawings, which helps more people comment on a design and spot conflicts early."
       ],
@@ -6633,13 +6770,15 @@
       ]
     },
     "tech:construction-digital-twins-327e53a3-4a61-41c6-b637-9b1a4f444863": {
-      "level": 7,
+      "level": 8,
       "explainer": "construction-digital-twins",
       "explainer_text": {
         "headline": "A digital twin is a model of the building site that changes as the site does.",
         "caption": "Live data keeps the replica current, so when a delivery is late the team sees which later work moves and can replan."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "A construction twin combines a three-dimensional model with live data from drones, site sensors, worker trackers, weather stations and schedule software. These feeds update the replica as work proceeds. Some twins also simulate structural loads, concrete curing and equipment movement, so a team can test a change before making it on site.",
         "Contractors, engineers, suppliers and safety managers use the twin as a shared view of the project. When a delivery slips or a concrete pour moves, it can work out which later tasks are affected, so the team can replan."
       ],
@@ -6693,6 +6832,16 @@
             "url": "https://dev.classmethod.jp/articles/aws-summit-online-2021-cus-37/",
             "title": "建設現場の遠隔管理をスマートに 〜建設現場のデジタルツインを実現〜 (CUS-37) #AWSSummit"
           }
+        },
+        {
+          "level": 8,
+          "reached_on": "2021-06-08",
+          "event": "Komatsu released Smart Construction Dashboard, a commercial web application that combines design plans, drone surveys and machine data into an up-to-date 3D view of a construction site.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cesium.com/blog/2021/06/08/smart-construction-dashboard-now-available",
+            "title": "Smart Construction Dashboard Now Available"
+          }
         }
       ],
       "forecasts": [
@@ -6736,6 +6885,8 @@
         "caption": "Emissions factors convert fuel, power and supplier records into a ledger with an audit-ready trail for regulatory reporting."
       },
       "description": [
+        "It works in real use, and it is the standard choice: 66.7% of global corporate market capitalization.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A carbon accounting platform collects utility bills, fuel purchases, supplier spending and meter readings from business systems. It multiplies these activity records by emissions factors, which state how much gas a unit of each activity releases. Suppliers can add their own measurements through surveys or data links. The results go into a ledger that auditors can trace back to the source records.",
         "Companies use the ledger to report emissions, plan reductions and test how an efficiency project or material swap affects their targets. A figure built from a generic factor is an estimate, so it can miss how a particular supplier actually produces."
       ],
@@ -6812,6 +6963,8 @@
         "caption": "Combined with phase-change materials and reflective membranes, such coatings can lower building and street temperatures by up to 10°C."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
         "Roof coatings use passive radiative cooling, which sends heat back to the sky, while reflective membranes and heat-absorbing phase-change materials add to the effect. Against floods, porous pavements and planted drainage channels called bioswales take in heavy rain. Floating structures and amphibious foundations let buildings rise with the water.",
         "The aim is to keep places cool and usable through heat and flooding with less reliance on powered equipment. Sensors on bridges and levees can also track heat expansion and the washing away of soil around foundations, so repairs happen before failure."
       ],
@@ -6930,14 +7083,94 @@
         }
       ]
     },
+    "tech:digital-government-services-17955b34-b214-4381-8af5-76cdd3b8b72f": {
+      "level": 9,
+      "explainer": "digital-government-services",
+      "explainer_text": {
+        "headline": "One national digital ID signs a citizen in across government ministries.",
+        "caption": "In South Korea, more than 45 million citizens use it for online services, from tax filing to property transactions."
+      },
+      "description": [
+        "It is fully proven, and it is in mainstream use.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "A citizen or business signs in to a web or mobile portal with a digital ID and files a request. A secure data-exchange layer lets agencies share records, so people give the same information only once. Payment systems can collect fees and send benefits directly.",
+        "These services take the place of paper forms and separate office visits for tasks such as filing taxes, registering civil events or claiming benefits. An online channel by its nature shuts out people who cannot get or use a connection, so they need an offline alternative."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1970",
+          "event": "John McCarthy's Bordeaux conference paper on the home information terminal described citizens dealing with government through a terminal, including filling out forms and paying for a licence. The online text is a later revision.",
+          "confidence": "medium",
+          "source": {
+            "url": "http://www-formal.stanford.edu/jmc/future/hoter1.html",
+            "title": "The Home Information Terminal"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1999-04-15",
+          "event": "Seoul Metropolitan Government launched the OPEN system, which put each step of civil petition handling online for citizens to track in real time, starting with 26 procedures.",
+          "confidence": "high",
+          "source": {
+            "url": "https://seoulsolution.kr/en/node/2370",
+            "title": "Seoul OPEN System (Seoul Solution)"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2002",
+          "event": "MOIS opened the G4C (Government for Citizens) portal, giving citizens internet-based civil services, after the 2001 e-Government Act.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.mois.go.kr/eng/sub/a03/digitalGovernmentHistory/screen.do",
+            "title": "Digital Government History"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2010",
+          "event": "Korea ranked first of 192 countries in the UN E-Government Development Index (and e-Participation Index), after 13th in 2003 and 5th in 2004, and stayed in the top three through 2022.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.koreatimes.co.kr/amp/economy/others/20100602/korea-sets-global-trend-on-e-government-service",
+            "title": "Korea sets global trend on e-Government service"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2022,
+          "statement": "The global pandemic accelerated digital transformation.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Accelerating Government Digitalization",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-289"
+        },
+        {
+          "year": 2023,
+          "statement": "The global pandemic accelerated digital transformation.",
+          "verdict": "faded",
+          "about": {
+            "title": "Accelerating Government Digitalization",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-493"
+        }
+      ]
+    },
     "tech:digital-twin-water-networks-af5c91ff-da6f-438e-be50-615884ef8f52": {
-      "level": 7,
+      "level": 8,
       "explainer": "digital-twin-water-networks",
       "explainer_text": {
         "headline": "A virtual copy of the water network, fed by live sensors, can flag trouble before a pipe bursts.",
         "caption": "Maintenance teams can act before a fault becomes a costly emergency or a service disruption."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Sensors in the pipe network measure flow, pressure and water quality and feed the readings into a hydraulic model. The model mirrors how the real network behaves and gives operators one view of the whole system. Unusual patterns, such as pressure swings that can precede a burst pipe, point to developing faults.",
         "Water utilities can use the twin to repair problems early instead of reacting after a failure. Operators can also try proposed changes on the model first and adjust pressure to reduce leaks and energy use."
       ],
@@ -6991,6 +7224,16 @@
             "url": "https://www.idrica.com/case-studies/digital-twin-valencia/",
             "title": "Global Omnium saves over 1 bn gallons of water a year thanks to GoAigua's Digital Twin"
           }
+        },
+        {
+          "level": 8,
+          "reached_on": "2011",
+          "event": "Innovyze introduces IWLive, a commercial product for water distribution control rooms that runs hydraulic simulations fed by SCADA telemetry and warns operators of predicted network problems.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.wateronline.com/doc/innovyze-launches-new-product-and-new-name-0001",
+            "title": "Innovyze Launches New Product And New Name At Asia Pacific Conference"
+          }
         }
       ],
       "forecasts": [
@@ -7024,6 +7267,8 @@
         "caption": "Real-time data keeps the replica current, and physics models with machine learning predict what a failure or a fix would do."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "The twin takes in readings from grid control systems, smart meters and weather sensors, along with records of the equipment. Physics-based models calculate how power flows, how equipment heats and how generators respond. Machine learning finds patterns in the data and predicts the states the system is heading toward.",
         "Grid operators use the replica to rehearse the loss of a line or generator without putting equipment or service at risk. It also helps them judge proposed investments, check new control methods and schedule maintenance according to the actual wear on equipment."
       ],
@@ -7110,6 +7355,8 @@
         "caption": "This can keep carbon from large emitters out of the air, but cost, infrastructure and policy still limit wider use."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Fiction, Dependencies.",
         "A capture unit separates carbon dioxide at an industrial source, such as a steel plant, or draws it from the atmosphere. The gas is compressed and carried by pipeline, ship, rail or truck. It then feeds industrial processes or goes into depleted oil reservoirs or saline aquifers, deep rock layers holding salt water.",
         "The purpose is to keep carbon from heavy industry and power plants out of the air while those plants keep operating. When injected into a working oil field, the gas also helps push out more oil as it is stored."
       ],
@@ -7206,6 +7453,8 @@
         "caption": "This opens deeper waters to offshore wind, though floating technology is still at an early stage."
       },
       "description": [
+        "It is fully proven, and early adopters use it: 7.1% of total global installed wind power capacity.",
+        "No record yet: Fiction.",
         "In shallower water, offshore wind turbines stand on fixed foundations, most often a monopile, a single steel cylinder driven into the sea floor. Deeper sites use floating platforms held by chains and anchors. A spar floats on a long ballasted column, while a semisubmersible spreads its buoyancy sideways. Cables carry the power to land.",
         "Offshore wind farms supply the onshore grid with power from large turbines placed at sea. Floating platforms open deeper water and can be assembled on shore and towed to the site. Fixed foundations are limited by water depth."
       ],
@@ -7282,6 +7531,8 @@
         "caption": "The repair can be scheduled into planned downtime instead of arriving as an emergency."
       },
       "description": [
+        "It is fully proven, and it is in mainstream use.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Sensors on a machine record signals such as vibration, sound, temperature and pressure, and oil analysis can add more. Models learn from past failures, then search the incoming readings for subtle changes that signal wear. Some also identify the kind of fault and create a work order in the maintenance management system.",
         "A forecast lets crews repair equipment during planned downtime. The usual alternatives are to wait for a breakdown, or to replace parts on a fixed calendar while they still have useful life."
       ],
@@ -7376,6 +7627,8 @@
         "caption": "Travellers support conservation by booking verified, community-owned experiences, with no separate donation to arrange."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "The marketplace screens each offer through its own verification or outside certification before travelers can book it. It tracks measures such as local jobs, carbon footprint per booking and money reaching the community. A share of the platform's fee goes automatically to restoration projects.",
         "The aim is to steer bookings toward locally owned guesthouses, family-run tour operators and community-managed nature experiences, whereas conventional booking systems mainly optimize for price and convenience. Travelers can also support conservation without arranging a separate donation."
       ],
@@ -7420,6 +7673,8 @@
         "caption": "A verifier can check the issuer's signature, often using public keys and a distributed ledger, without relying on the issuer each time."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "A trusted issuer signs a credential cryptographically, and the holder stores it in the identity wallet, for example on a phone. When a service asks for proof, the holder presents only the details it needs. The verifier checks the issuer's signature using public keys, often recorded on a distributed ledger, without contacting the issuer each time.",
         "These wallets let a person prove facts about themselves while keeping control of the data, instead of leaving it with central organizations. Sharing only selected details reduces how much personal information each service receives."
       ],
@@ -7516,6 +7771,8 @@
         "caption": "Water is filtered and stored for release or reuse, which eases flooding, although an extreme storm can still saturate the system."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Green roofs, permeable pavements, rain gardens and constructed wetlands let a sponge city take in rain instead of sending it all to drains. Water soaks into these surfaces and plantings, which filter out pollutants. Some of it replenishes groundwater, and stored water can be released or reused later.",
         "The design eases flooding where hard surfaces would overwhelm ordinary drainage, and it keeps water available for dry periods. Its limit is capacity: an extreme storm can saturate the surfaces and stores."
       ],
@@ -7614,6 +7871,77 @@
         }
       ]
     },
+    "tech:underground-flood-control-tunnels-7af22ae7-95f9-4afc-9c69-6ead404fd540": {
+      "level": 9,
+      "description": [
+        "It is fully proven, but use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "Inlet shafts take water that a river or sewer cannot carry and drop it into a large tunnel or reservoir deep below the streets. The water is held there or moved elsewhere. After the peak passes, pumps send it to a river or a treatment plant.",
+        "Building downward adds drainage capacity where the land above is already occupied. The volume is fixed, so sewers overflow again once the tunnel is full. Streets can also still flood when rain exceeds what the older local sewers can take in."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1966",
+          "event": "The City of Chicago proposed the Lawrence Avenue sewer project, a small-scale rock tunnel meant to demonstrate the principles of its Underflow Plan for storing combined sewer and storm overflow in deep tunnels.",
+          "confidence": "high",
+          "source": {
+            "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=9101RQ0X.TXT",
+            "title": "Combined Sewer Overflow Abatement Technology: A Compilation of Papers (FWQA, June 1970)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1968-10",
+          "event": "St. Anthony Falls Laboratory reported model studies for Chicago's Lawrence Avenue system: drop shafts feeding a deep storm water storage tunnel, and surges in the system under various discharges.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://conservancy.umn.edu/server/api/core/items/633f524e-257b-404f-a239-658e6fe113cb",
+            "title": "Model Studies - Lawrence Avenue Sewer System, City of Chicago"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1980",
+          "event": "The Upper Des Plaines tunnel system, just north of O'Hare Airport, was completed as a pilot for Chicago's deep tunnel plan.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.constructionequipmentguide.com/chicago-discovers-solution-to-water-woes/420?markdown=1",
+            "title": "Chicago Discovers Solution to Water Woes"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1981",
+          "event": "The Upper Des Plaines Tunnel System began operation, the first part of Chicago's Tunnel and Reservoir Plan in real service.",
+          "confidence": "high",
+          "source": {
+            "url": "https://mwrd.org/node/74",
+            "title": "MWRD Tunnel and Reservoir Plan timeline"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2002-08-01",
+          "event": "MMC Engineering and Gamuda were reported to have won a design and build contract for a combined highway and flood control tunnel in Kuala Lumpur.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.tunnelsandtunnelling.com/news/malaysian-award/",
+            "title": "Malaysian award"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2024-08-28",
+          "event": "A journal article reports that Chicago, Singapore, Tokyo and Hong Kong use deep tunnel drainage systems and that several Chinese cities have started building and researching them.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.mdpi.com/2073-4441/16/17/2429",
+            "title": "The Governance and Optimization of Urban Flooding in Dense Urban Areas Utilizing Deep Tunnel Drainage Systems: A Case Study of Guangzhou, China"
+          }
+        }
+      ]
+    },
     "tech:urban-digital-twins-32f363e7-6078-4c77-bacb-aa34112f5d7e": {
       "level": 7,
       "explainer": "urban-digital-twins",
@@ -7622,6 +7950,8 @@
         "caption": "Planners can simulate a flood or a new transit line before anything physical is built."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "An urban digital twin combines geographic map data, networked sensors and simulation software into a 3D replica. Live readings keep the replica in step with the real place, unlike a static map or architectural model. Planners change conditions in the model, for example by adding a transit line, and simulate the effects.",
         "A twin lets planners test traffic changes, evacuations, flooding or urban heat before acting in the physical city. It also gives agencies that work separately a common picture for their decisions."
       ],
@@ -7768,6 +8098,8 @@
         "caption": "Planners can simulate a flood or a new transit line before anything physical is built."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "An urban digital twin combines geographic map data, networked sensors and simulation software into a 3D replica. Live readings keep the replica in step with the real place, unlike a static map or architectural model. Planners change conditions in the model, for example by adding a transit line, and simulate the effects.",
         "A twin lets planners test traffic changes, evacuations, flooding or urban heat before acting in the physical city. It also gives agencies that work separately a common picture for their decisions."
       ],
@@ -7914,6 +8246,8 @@
         "caption": "Automated sorting runs without fatigue and raises the purity of recovered material, though damaged or obscured items remain a challenge."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Rules, Barriers, Fiction, Dependencies.",
         "Waste rides a conveyor belt past high-speed cameras, in some setups paired with spectral imaging, which records how surfaces reflect different wavelengths of light. Software classifies each item by features such as shape, color and material properties. A robotic arm or a jet of air then moves the item into the right bin.",
         "The job is to recover cleaner plastics, metals, paper and glass, sorting continuously with less manual labor. Because recognition depends on what the sensors can see, damaged or hidden items are harder to identify."
       ],
@@ -7995,77 +8329,17 @@
     "tech:insar-ground-motion-monitoring-62bd4319-2839-502b-9ddd-6bf146fbda92": {
       "level": 9,
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
         "InSAR compares radar images of one place, taken at different times from the same position in orbit. A change in the phase of the returned signal shows how far a surface moved toward or away from the satellite. Processing a long series of images picks out stable reflecting points and tracks each one over years.",
         "Authorities can use it to map subsidence and landslides and to watch dams, bridges, railways and buildings across large areas. The radar measures movement only along its line of sight, so it is less sensitive to north-south motion."
-      ]
-    },
-    "tech:decentralized-booking-markets-7a3d6059-e929-4f78-9a62-777bfdcc84d1": {
-      "level": 7,
-      "explainer": "decentralized-booking-markets",
-      "explainer_text": {
-        "headline": "A smart contract takes the travel agency's place between traveler and provider.",
-        "caption": "Code handles payment and cancellation on a blockchain, with the aim of cutting commission so providers keep more revenue."
-      },
-      "description": [
-        "A smart contract, a program that carries out agreed terms, takes the travel agency's place between traveler and provider. It handles payment and cancellation, and travelers pay with cryptocurrency or digital tokens. Each booking goes onto a blockchain, a shared record that both sides can trust without a central authority.",
-        "These markets aim to cut commission fees, so providers keep more of each sale and can potentially charge travelers less. Storing reviews and traveler preferences on the blockchain is meant to show that feedback is authentic and give users control of their data."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "2015-11-05",
-          "event": "Slock.it described the principle of smart contracts on Ethereum that let people rent or share physical property peer-to-peer, with deposits and rental payments settled automatically and no third party.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://bitcoinmagazine.com/technical/slock-it-to-introduce-smart-locks-linked-to-smart-ethereum-contracts-decentralize-the-sharing-economy-1446746719",
-            "title": "Slock.it to Introduce Smart Locks Linked to Smart Ethereum Contracts, Decentralizing the Sharing Economy"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2017-08-23",
-          "event": "Winding Tree described a blockchain-powered B2B marketplace for travel inventory on public Ethereum, where suppliers list directly with no platform fees.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://venturebeat.com/technology/blockchain-startup-winding-tree-could-upend-the-travel-industry",
-            "title": "Blockchain startup Winding Tree could upend the travel industry"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2018-01-19",
-          "event": "LockChain (LockTrip) released a public alpha of its blockchain booking marketplace with about 600 integrated listings. Smart contracts handle the booking process, and travelers pay in LOC or ETH.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.coinspeaker.com/lockchain-launches-0-commission-travel-marketplace-hotels-short-term-rentals/",
-            "title": "LockChain Launches Its 0% Commission Travel Marketplace for Hotels and Short Term Rentals"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2018-02",
-          "event": "Bee Token's co-founders tested the Beenest blockchain home-rental platform in real conditions, staying with a pilot host in Denver while attending ETHDenver.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://bitcointalk.org/index.php?topic=2213527.80",
-            "title": "[ANN] The Bee Token (forum thread, post of 2018-02-21)"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2018-08-14",
-          "event": "An independent user reported booking through LockTrip's alpha marketplace after buying LOC tokens on an exchange and moving them to the LockTrip account.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.ipaddressguide.org/my-first-real-life-experience-with-locktrip/",
-            "title": "My first real-life experience with LockTrip"
-          }
-        }
       ]
     },
     "tech:storm-surge-barriers-e460334b-fb3a-4f2f-98ed-c0e0bf3e94a6": {
       "level": 9,
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "A row or pair of large gates spans the waterway. In normal weather they stay open, so ships, fish and tides pass through. When a surge is forecast, the gates swing, drop or rotate shut and hold back the sea.",
         "The barrier protects low-lying towns from flooding while, unlike a fixed dike, leaving the waterway open the rest of the time. Its protection depends on moving parts: if the gates fail to close, the land behind them is exposed."
       ],
@@ -8121,6 +8395,104 @@
           }
         }
       ]
+    },
+    "tech:decentralized-booking-markets-7a3d6059-e929-4f78-9a62-777bfdcc84d1": {
+      "level": 7,
+      "explainer": "decentralized-booking-markets",
+      "explainer_text": {
+        "headline": "A smart contract takes the travel agency's place between traveler and provider.",
+        "caption": "Code handles payment and cancellation on a blockchain, with the aim of cutting commission so providers keep more revenue."
+      },
+      "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Cost, Rules, Barriers, Fiction, Dependencies.",
+        "A smart contract, a program that carries out agreed terms, takes the travel agency's place between traveler and provider. It handles payment and cancellation, and travelers pay with cryptocurrency or digital tokens. Each booking goes onto a blockchain, a shared record that both sides can trust without a central authority.",
+        "These markets aim to cut commission fees, so providers keep more of each sale and can potentially charge travelers less. Storing reviews and traveler preferences on the blockchain is meant to show that feedback is authentic and give users control of their data."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "2015-11-05",
+          "event": "Slock.it described the principle of smart contracts on Ethereum that let people rent or share physical property peer-to-peer, with deposits and rental payments settled automatically and no third party.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://bitcoinmagazine.com/technical/slock-it-to-introduce-smart-locks-linked-to-smart-ethereum-contracts-decentralize-the-sharing-economy-1446746719",
+            "title": "Slock.it to Introduce Smart Locks Linked to Smart Ethereum Contracts, Decentralizing the Sharing Economy"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2017-08-23",
+          "event": "Winding Tree described a blockchain-powered B2B marketplace for travel inventory on public Ethereum, where suppliers list directly with no platform fees.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://venturebeat.com/technology/blockchain-startup-winding-tree-could-upend-the-travel-industry",
+            "title": "Blockchain startup Winding Tree could upend the travel industry"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2018-01-19",
+          "event": "LockChain (LockTrip) released a public alpha of its blockchain booking marketplace with about 600 integrated listings. Smart contracts handle the booking process, and travelers pay in LOC or ETH.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.coinspeaker.com/lockchain-launches-0-commission-travel-marketplace-hotels-short-term-rentals/",
+            "title": "LockChain Launches Its 0% Commission Travel Marketplace for Hotels and Short Term Rentals"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2018-02",
+          "event": "Bee Token's co-founders tested the Beenest blockchain home-rental platform in real conditions, staying with a pilot host in Denver while attending ETHDenver.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://bitcointalk.org/index.php?topic=2213527.80",
+            "title": "[ANN] The Bee Token (forum thread, post of 2018-02-21)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2018-08-14",
+          "event": "An independent user reported booking through LockTrip's alpha marketplace after buying LOC tokens on an exchange and moving them to the LockTrip account.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.ipaddressguide.org/my-first-real-life-experience-with-locktrip/",
+            "title": "My first real-life experience with LockTrip"
+          }
+        }
+      ]
+    }
+  },
+  "compare_finding": {
+    "text": "Vienna, Paris and Tokyo have more overnight stays and fewer new homes per resident than in 2019.",
+    "line": "Overnight stays per resident",
+    "since": 2019,
+    "share": false,
+    "maps": {
+      "netherlands-amsterdam": {
+        "from": 21.299,
+        "to": 23.755
+      },
+      "austria-vienna": {
+        "from": 9.275,
+        "to": 9.905
+      },
+      "france-paris": {
+        "from": 17.558,
+        "to": 20.304
+      },
+      "us-nyc": {
+        "from": 4.654,
+        "to": 4.438
+      },
+      "japan-tokyo": {
+        "from": 5.64,
+        "to": 7.579
+      },
+      "uae-dubai-city": {
+        "from": 9.568,
+        "to": 9.793
+      }
     }
   }
 }
