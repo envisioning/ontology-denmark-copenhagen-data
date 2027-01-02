@@ -5313,12 +5313,12 @@
         },
         {
           "level": 8,
-          "reached_on": "2016-05",
-          "event": "Navya's Arma driverless shuttle was sold to and used by a customer: EDF replaced a diesel bus with an Arma at the Civaux nuclear plant, and the Arma was offered for sale.",
-          "confidence": "medium",
+          "reached_on": "2014-01-06",
+          "event": "Induct launched Navia, an electric driverless shuttle, in the United States and announced it as commercially available.",
+          "confidence": "high",
           "source": {
-            "url": "https://cleantechnica.com/2016/05/16/first-autonomous-electric-vehicle-hits-the-road/",
-            "title": "First Autonomous Electric Vehicle Hits The Road"
+            "url": "https://prnewswire.com/news-releases/induct-launches-navia-the-first-100-percent-electric-self-driving-shuttle-in-the-us-238980311.html",
+            "title": "Induct launches Navia, the first 100 percent electric self-driving shuttle in the US"
           }
         }
       ],
@@ -6955,134 +6955,6 @@
         }
       ]
     },
-    "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434": {
-      "level": 7,
-      "explainer": "climate-adaptive-infrastructure",
-      "explainer_text": {
-        "headline": "A passive roof coating sends heat back to the sky, so a building cools without external power.",
-        "caption": "Combined with phase-change materials and reflective membranes, such coatings can lower building and street temperatures by up to 10°C."
-      },
-      "description": [
-        "A prototype works in real conditions.",
-        "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
-        "Roof coatings use passive radiative cooling, which sends heat back to the sky, while reflective membranes and heat-absorbing phase-change materials add to the effect. Against floods, porous pavements and planted drainage channels called bioswales take in heavy rain. Floating structures and amphibious foundations let buildings rise with the water.",
-        "The aim is to keep places cool and usable through heat and flooding with less reliance on powered equipment. Sensors on bridges and levees can also track heat expansion and the washing away of soil around foundations, so repairs happen before failure."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1967",
-          "event": "Félix Trombe hypothesized passive daytime radiative cooling through the atmospheric infrared window.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Passive_daytime_radiative_cooling",
-            "title": "Passive daytime radiative cooling"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1967-03-21",
-          "event": "Felix Trombe's patent (filed 1965-10-14) describes radiating devices for air conditioning of buildings, with roof-mounted and north-side radiators.",
-          "confidence": "low",
-          "source": {
-            "url": "https://patents.google.com/patent/US3310102A/en",
-            "title": "Devices for lowering the temperature of a body by heat radiation therefrom (US 3,310,102)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1972",
-          "event": "Franklin Institute Research Laboratories, for the US EPA, reported lab tests of porous asphalt concrete for urban runoff control.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://agris.fao.org/search/en/records/65dde83d4c5aef494fd708a7",
-            "title": "Investigation of porous pavements for urban runoff control"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1980-11",
-          "event": "Lawrence Berkeley Laboratory built a radiative cooling test facility and tested two prototype radiator surfaces (aluminized PVF and white paint under polyethylene windscreens).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/6541558",
-            "title": "Radiative cooling test facility and performance evaluation of 4-MIL aluminized polyvinyl fluoride and white-paint surfaces"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1991",
-          "event": "Lawrence Berkeley Laboratory began monitoring high-albedo roof coatings on one house and two school bungalows in Sacramento (summers 1991 and 1992), measuring cooling energy and peak power savings.",
-          "confidence": "high",
-          "source": {
-            "url": "https://eta-publications.lbl.gov/bibcite/export/bibtex/bibcite_reference/25693",
-            "title": "Peak power and cooling energy savings of high-albedo roofs (Energy and Buildings 25, 1997)"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2007",
-          "event": "The Buoyant Foundation Project's first amphibious retrofit prototype, a shotgun-style house in New Orleans, floated in a flood test with water pumped from the nearby river.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.greenmatters.com/home/2018/01/04/ML8rn/engineers-have-developed-a-system-to-make-houses-float-during-flooding",
-            "title": "Engineers Have Developed a System to Make Houses Float During Flooding"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2019-12",
-          "event": "Grocery Outlet installed SkyCool radiative cooling panels on its Stockton, California store roof (Lime Energy financed); refrigeration energy use fell 15%. SkyCool had signed several paying California customers from 2017 to 2019.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.popsci.com/science/modern-air-conditioning-obsolete/",
-            "title": "This California company wants to make modern AC obsolete"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2024,
-          "statement": "New practices and technologies are helping us plan for future climate change and crises.",
-          "verdict": null,
-          "about": {
-            "title": "Resilient Design",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-500"
-        },
-        {
-          "year": 2025,
-          "statement": "Cities are integrating floating infrastructure, climate-adaptive transit, and resource-efficient developments to enhance resilience and sustainability.",
-          "verdict": null,
-          "about": {
-            "title": "Hybrid Urban Systems",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-369"
-        },
-        {
-          "year": 2025,
-          "statement": "Cities are deploying AI, ecological modeling, and green infrastructure to mitigate rising urban temperatures and enhance climate resilience.",
-          "verdict": null,
-          "about": {
-            "title": "Cooling & Green Infrastructure",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-370"
-        },
-        {
-          "year": 2025,
-          "statement": "The rise of resilient design in response to climate change, disease, and humanitarian disasters is transforming the built environment.",
-          "verdict": null,
-          "about": {
-            "title": "Resilient Design",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-501"
-        }
-      ]
-    },
     "tech:digital-government-services-17955b34-b214-4381-8af5-76cdd3b8b72f": {
       "level": 9,
       "explainer": "digital-government-services",
@@ -7362,33 +7234,13 @@
       ],
       "history": [
         {
-          "level": 1,
-          "reached_on": "1977-03",
-          "event": "Cesare Marchetti proposed a fossil-fuel cycle in which CO2 is collected at conversion points and disposed of by injection into sinking deep-ocean currents.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://weathermodificationhistory.com/1977-cesare-marchetti-coins-term-geoengineering/index.html",
-            "title": "1977: Cesare Marchetti coins term geoengineering"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1980-05",
-          "event": "Albanese and Steinberg at Brookhaven published a design study for capturing CO2 from fossil power plant stacks with seawater or monoethanolamine and injecting it into the deep ocean.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.osti.gov/biblio/5384102",
-            "title": "Environmental control technology for atmospheric carbon dioxide. Final report"
-          }
-        },
-        {
           "level": 3,
-          "reached_on": "1986-10",
-          "event": "Battelle Columbus ran Argonne-designed combustor tests of pulverized coal burning in CO2/O2 mixtures, the oxy-fuel route to CO2 capture, and Argonne compared its model with the data.",
+          "reached_on": "1972",
+          "event": "The Terrell gas processing plant in Texas, along with several other plants, began supplying captured CO2 through a long-distance pipeline to an oilfield.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.osti.gov/biblio/7054706-modeling-study-pulverized-coal-combustion-co-sub-sub-atmospheres",
-            "title": "A modeling study of pulverized coal combustion in CO2/O2 atmospheres"
+            "url": "https://www.c2es.org/content/carbon-capture/",
+            "title": "Carbon Capture"
           }
         },
         {
@@ -7763,114 +7615,6 @@
         }
       ]
     },
-    "tech:sponge-city-6a538679-f3d1-46ee-af55-c6c344401826": {
-      "level": 8,
-      "explainer": "sponge-city",
-      "explainer_text": {
-        "headline": "A sponge city soaks up rain where it lands, instead of sending it all straight to the drains.",
-        "caption": "Water is filtered and stored for release or reuse, which eases flooding, although an extreme storm can still saturate the system."
-      },
-      "description": [
-        "It works in real use, but commercial use is at an early stage.",
-        "No record yet: Cost, Barriers, Fiction, Dependencies.",
-        "Green roofs, permeable pavements, rain gardens and constructed wetlands let a sponge city take in rain instead of sending it all to drains. Water soaks into these surfaces and plantings, which filter out pollutants. Some of it replenishes groundwater, and stored water can be released or reused later.",
-        "The design eases flooding where hard surfaces would overwhelm ordinary drainage, and it keeps water available for dry periods. Its limit is capacity: an extreme storm can saturate the surfaces and stores."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1933",
-          "event": "Robert Horton published the infiltration principle: the ground surface divides rainfall between water that soaks in and water that takes another course.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://hess.copernicus.org/articles/25/851/2021/hess-25-851-2021.html",
-            "title": "Beven (2021), review of Horton's 1933 infiltration paper, HESS 25, 851"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1990",
-          "event": "Prince George's County, Maryland began the Low Impact Development approach as an alternative to conventional stormwater practice, starting with bioretention.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Low-impact_development_(U.S._and_Canada)",
-            "title": "Low-impact development (U.S. and Canada)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1995",
-          "event": "Washington State researchers ran soil column experiments showing that infiltration soils remove cadmium, copper, lead and zinc from highway runoff.",
-          "confidence": "high",
-          "source": {
-            "url": "https://rosap.ntl.bts.gov/view/dot/13434",
-            "title": "Assessment of Groundwater Pollution Potential Resulting From Stormwater Infiltration BMPs"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1995",
-          "event": "University of Guelph built four instrumented parking pavements, including porous pavers with infiltration cells, and tested them in the laboratory and in a parking lot.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.chijournal.org/R183-24",
-            "title": "Provision of Parking Lot Pavement for Surface Water Pollution Control Studies"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2002-12",
-          "event": "Seattle Public Utilities' 2nd Avenue SEA Street pilot (bioswales, trees and shrubs in place of curbs and gutters) was monitored in a real street: 99% cut in potential surface runoff, no runoff recorded since December 2002.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.fema.gov/node/452570",
-            "title": "2nd Avenue SEA Street, Seattle, Washington"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2015-04",
-          "event": "China selected the first 16 pilot sponge cities, which built and ran sponge measures in real urban areas under the finance, housing and water ministries.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.mdpi.com/2073-4441/9/9/594",
-            "title": "Sponge city program review (Water 2017, 9, 594)"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2016-09",
-          "event": "Guyuan city signed a sponge city PPP agreement with a consortium led by Beijing Capital for a 44 km2 project; this is a commercial contract for sponge city construction.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.infrapppworld.com/update/beijing-capitals-first-sponge-city-ppp-project-signs-contract-and-breaks-ground",
-            "title": "Beijing Capital's first Sponge City PPP project signs contract and breaks ground"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2025,
-          "statement": "Cities are deploying AI, ecological modeling, and green infrastructure to mitigate rising urban temperatures and enhance climate resilience.",
-          "verdict": null,
-          "about": {
-            "title": "Cooling & Green Infrastructure",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-370"
-        },
-        {
-          "year": 2025,
-          "statement": "Cities are deploying AI, sensor networks, and nature-based solutions to manage stormwater and reduce flood risks in the face of climate change.",
-          "verdict": null,
-          "about": {
-            "title": "Water Resilience & Flood Management",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-371"
-        }
-      ]
-    },
     "tech:underground-flood-control-tunnels-7af22ae7-95f9-4afc-9c69-6ead404fd540": {
       "level": 9,
       "description": [
@@ -7978,12 +7722,12 @@
         },
         {
           "level": 3,
-          "reached_on": "2006-09-10",
-          "event": "MIT SENSEable City Lab shows Real Time Rome at the Venice Biennale: live data from cell phones and GPS on buses and taxis mapped onto the city to show how Rome works in real time.",
+          "reached_on": "2004",
+          "event": "Kyoto University researchers linked a vision sensor network on a Kyoto Station platform to a 3D virtual station built on their FreeWalk simulator, so that virtual figures followed the movements of real passengers.",
           "confidence": "medium",
           "source": {
-            "url": "https://news.mit.edu/2006/realtime-rome",
-            "title": "Real Time Rome"
+            "url": "https://langrid.github.io/crest-digitalcity/research/kyotosta/index.html",
+            "title": "Digital City project research page on trans-space communication at Kyoto Station (citing Transcendent Communication, CHI 2004)"
           }
         },
         {
@@ -8126,12 +7870,12 @@
         },
         {
           "level": 3,
-          "reached_on": "2006-09-10",
-          "event": "MIT SENSEable City Lab shows Real Time Rome at the Venice Biennale: live data from cell phones and GPS on buses and taxis mapped onto the city to show how Rome works in real time.",
+          "reached_on": "2004",
+          "event": "Kyoto University researchers linked a vision sensor network on a Kyoto Station platform to a 3D virtual station built on their FreeWalk simulator, so that virtual figures followed the movements of real passengers.",
           "confidence": "medium",
           "source": {
-            "url": "https://news.mit.edu/2006/realtime-rome",
-            "title": "Real Time Rome"
+            "url": "https://langrid.github.io/crest-digitalcity/research/kyotosta/index.html",
+            "title": "Digital City project research page on trans-space communication at Kyoto Station (citing Transcendent Communication, CHI 2004)"
           }
         },
         {
@@ -8238,6 +7982,13 @@
         }
       ]
     },
+    "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434": {
+      "explainer": "climate-adaptive-infrastructure",
+      "explainer_text": {
+        "headline": "A passive roof coating sends heat back to the sky, so a building cools without external power.",
+        "caption": "Combined with phase-change materials and reflective membranes, such coatings can lower building and street temperatures by up to 10°C."
+      }
+    },
     "tech:machine-vision-recycling-system-6455ac56-fd30-48a5-9bba-b3188ddb8304": {
       "level": 7,
       "explainer": "machine-vision-recycling-systems",
@@ -8246,8 +7997,8 @@
         "caption": "Automated sorting runs without fatigue and raises the purity of recovered material, though damaged or obscured items remain a challenge."
       },
       "description": [
-        "A prototype works in real conditions, and commercial use is at an early stage.",
-        "No record yet: Rules, Barriers, Fiction, Dependencies.",
+        "A prototype works in real conditions.",
+        "No record yet: Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Waste rides a conveyor belt past high-speed cameras, in some setups paired with spectral imaging, which records how surfaces reflect different wavelengths of light. Software classifies each item by features such as shape, color and material properties. A robotic arm or a jet of air then moves the item into the right bin.",
         "The job is to recover cleaner plastics, metals, paper and glass, sorting continuously with less manual labor. Because recognition depends on what the sensors can see, damaged or hidden items are harder to identify."
       ],
@@ -8326,13 +8077,112 @@
         }
       ]
     },
-    "tech:insar-ground-motion-monitoring-62bd4319-2839-502b-9ddd-6bf146fbda92": {
-      "level": 9,
+    "tech:sponge-city-6a538679-f3d1-46ee-af55-c6c344401826": {
+      "level": 8,
+      "explainer": "sponge-city",
+      "explainer_text": {
+        "headline": "A sponge city soaks up rain where it lands, instead of sending it all straight to the drains.",
+        "caption": "Water is filtered and stored for release or reuse, which eases flooding, although an extreme storm can still saturate the system."
+      },
       "description": [
-        "It is fully proven.",
-        "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
-        "InSAR compares radar images of one place, taken at different times from the same position in orbit. A change in the phase of the returned signal shows how far a surface moved toward or away from the satellite. Processing a long series of images picks out stable reflecting points and tracks each one over years.",
-        "Authorities can use it to map subsidence and landslides and to watch dams, bridges, railways and buildings across large areas. The radar measures movement only along its line of sight, so it is less sensitive to north-south motion."
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "Green roofs, permeable pavements, rain gardens and constructed wetlands let a sponge city take in rain instead of sending it all to drains. Water soaks into these surfaces and plantings, which filter out pollutants. Some of it replenishes groundwater, and stored water can be released or reused later.",
+        "The design eases flooding where hard surfaces would overwhelm ordinary drainage, and it keeps water available for dry periods. Its limit is capacity: an extreme storm can saturate the surfaces and stores."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1933",
+          "event": "Robert Horton published the infiltration principle: the ground surface divides rainfall between water that soaks in and water that takes another course.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://hess.copernicus.org/articles/25/851/2021/hess-25-851-2021.html",
+            "title": "Beven (2021), review of Horton's 1933 infiltration paper, HESS 25, 851"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1990",
+          "event": "Prince George's County, Maryland began the Low Impact Development approach as an alternative to conventional stormwater practice, starting with bioretention.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Low-impact_development_(U.S._and_Canada)",
+            "title": "Low-impact development (U.S. and Canada)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1995",
+          "event": "Washington State researchers ran soil column experiments showing that infiltration soils remove cadmium, copper, lead and zinc from highway runoff.",
+          "confidence": "high",
+          "source": {
+            "url": "https://rosap.ntl.bts.gov/view/dot/13434",
+            "title": "Assessment of Groundwater Pollution Potential Resulting From Stormwater Infiltration BMPs"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1995",
+          "event": "University of Guelph built four instrumented parking pavements, including porous pavers with infiltration cells, and tested them in the laboratory and in a parking lot.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.chijournal.org/R183-24",
+            "title": "Provision of Parking Lot Pavement for Surface Water Pollution Control Studies"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2002-12",
+          "event": "Seattle Public Utilities' 2nd Avenue SEA Street pilot (bioswales, trees and shrubs in place of curbs and gutters) was monitored in a real street: 99% cut in potential surface runoff, no runoff recorded since December 2002.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.fema.gov/node/452570",
+            "title": "2nd Avenue SEA Street, Seattle, Washington"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2015-04",
+          "event": "China selected the first 16 pilot sponge cities, which built and ran sponge measures in real urban areas under the finance, housing and water ministries.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.mdpi.com/2073-4441/9/9/594",
+            "title": "Sponge city program review (Water 2017, 9, 594)"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2016-09",
+          "event": "Guyuan city signed a sponge city PPP agreement with a consortium led by Beijing Capital for a 44 km2 project; this is a commercial contract for sponge city construction.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.infrapppworld.com/update/beijing-capitals-first-sponge-city-ppp-project-signs-contract-and-breaks-ground",
+            "title": "Beijing Capital's first Sponge City PPP project signs contract and breaks ground"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "Cities are deploying AI, ecological modeling, and green infrastructure to mitigate rising urban temperatures and enhance climate resilience.",
+          "verdict": null,
+          "about": {
+            "title": "Cooling & Green Infrastructure",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-370"
+        },
+        {
+          "year": 2025,
+          "statement": "Cities are deploying AI, sensor networks, and nature-based solutions to manage stormwater and reduce flood risks in the face of climate change.",
+          "verdict": null,
+          "about": {
+            "title": "Water Resilience & Flood Management",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-371"
+        }
       ]
     },
     "tech:storm-surge-barriers-e460334b-fb3a-4f2f-98ed-c0e0bf3e94a6": {
@@ -8352,6 +8202,16 @@
           "source": {
             "url": "https://www.stichtingblauwelijn.nl/tresor/andere-lijsten/stroband-van-veen-bij-na/",
             "title": "Stroband-Van Veen bij NA"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1956-09",
+          "event": "The US Army Waterways Experiment Station tested barrier plans with sluice gates and navigation openings in a scale model of Narragansett Bay, and the barriers sharply lowered the simulated hurricane tide at Providence.",
+          "confidence": "high",
+          "source": {
+            "url": "https://archive.org/stream/protectionofnarr00wate/protectionofnarr00wate_djvu.txt",
+            "title": "Protection of Narragansett Bay from hurricane tides: hydraulic model investigation, interim report (February 1957)"
           }
         },
         {
@@ -8404,8 +8264,8 @@
         "caption": "Code handles payment and cancellation on a blockchain, with the aim of cutting commission so providers keep more revenue."
       },
       "description": [
-        "A prototype works in real conditions, and commercial use is at an early stage.",
-        "No record yet: Cost, Rules, Barriers, Fiction, Dependencies.",
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "A smart contract, a program that carries out agreed terms, takes the travel agency's place between traveler and provider. It handles payment and cancellation, and travelers pay with cryptocurrency or digital tokens. Each booking goes onto a blockchain, a shared record that both sides can trust without a central authority.",
         "These markets aim to cut commission fees, so providers keep more of each sale and can potentially charge travelers less. Storing reviews and traveler preferences on the blockchain is meant to show that feedback is authentic and give users control of their data."
       ],
@@ -8461,10 +8321,61 @@
           }
         }
       ]
+    },
+    "tech:insar-ground-motion-monitoring-62bd4319-2839-502b-9ddd-6bf146fbda92": {
+      "level": 9,
+      "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
+        "InSAR compares radar images of one place, taken at different times from the same position in orbit. A change in the phase of the returned signal shows how far a surface moved toward or away from the satellite. Processing a long series of images picks out stable reflecting points and tracks each one over years.",
+        "Authorities can use it to map subsidence and landslides and to watch dams, bridges, railways and buildings across large areas. The radar measures movement only along its line of sight, so it is less sensitive to north-south motion."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1990-01-26",
+          "event": "JPL researchers filed a patent reporting that repeat Seasat radar images of California's Imperial Valley revealed small surface height changes, attributed to swelling clays and checked against irrigation records.",
+          "confidence": "high",
+          "source": {
+            "url": "https://patents.google.com/patent/US4975704",
+            "title": "US4975704A: Method for detecting surface motions and mapping small terrestrial or planetary surface deformations with synthetic aperture radar"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1997",
+          "event": "Massonnet, Holzer and Vadon used ERS-1 interferometry to map subsidence at the East Mesa geothermal field in California, in agreement with sparse levelling data.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.usgs.gov/publications/land-subsidence-caused-east-mesa-geothermal-field-california-observed-using-sar",
+            "title": "Land subsidence caused by the East Mesa geothermal field, California, observed using SAR interferometry"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1998",
+          "event": "A USGS-led team produced satellite radar maps of land subsidence across the Antelope Valley groundwater basin in California and tested them against borehole extensometer data.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.usgs.gov/publications/detection-aquifer-system-compaction-and-land-subsidence-using-interferometric",
+            "title": "Detection of aquifer system compaction and land subsidence using interferometric synthetic aperture radar, Antelope Valley, Mojave Desert, California"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2000",
+          "event": "Tele-Rilevamento Europa (TRE) was set up in Milan as a Politecnico di Milano spin-off to sell the PSInSAR ground motion measurement technique.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://eomag.eu/tre-15-years-of-expertise-in-insar-technology/",
+            "title": "TRE: 15 years of expertise in InSAR technology"
+          }
+        }
+      ]
     }
   },
   "compare_finding": {
-    "text": "Vienna, Paris and Tokyo have more overnight stays and fewer new homes per resident than in 2019.",
+    "text": "New York has 4.6% fewer overnight stays per resident than in 2019, Tokyo 34% more.",
     "line": "Overnight stays per resident",
     "since": 2019,
     "share": false,
